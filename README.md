@@ -2,6 +2,8 @@
 
 一个面向**零基础小白**的 AI 教师技能：每次你给 AI 布置任务，AI 都会在结论里自动附赠一份「知识讲解」，让你在做任务的同时，慢慢搞懂软件 / 代码领域的基础概念。
 
+作品集展示：[教师 Skill · 胡运奇作品集](https://hudashuai36493729.github.io/portfolio/works.html#teacher-explainer)
+
 ## 这个技能能做什么
 
 每次任务完成后，AI 会：
